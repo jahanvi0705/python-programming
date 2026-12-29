@@ -148,3 +148,155 @@
 # b = int(input("enter second number:"))
 # print(a>=b)
 
+# #strings
+
+# #three ways to declare a string(avoids confusion)
+# str1 = 'hello'
+# str2 = "hello all" #--> most suitable
+# str3 = """this is a string"""
+# print(str1,str2,str3)
+
+# #new line and tab
+# print("my name is janvi.\n I am 19 years old")#new line
+# print("what is your name?\t where are you from?")#tab space
+
+# #basic operations on string
+
+# #concatenation(process of combining two strings)
+# str1 = "hello"
+# str2 = "world"
+# print(str1+str2)
+# print(str1+" "+str2)#for adding space in between
+
+# #length of string[len(str)]
+# str1 = "ninety nine" #the space is also counted as an alphabet
+# str2 = "sixty"   
+# print(len(str1))   #11
+# print(len(str2))   #5
+
+# #indexing(starts from zero)
+# str = "AI institute"
+# print(str[4])#n
+# print(str[3])#i
+# print(str[10])#t
+# print(str[7])#s
+
+# #slicing(ending index is not printed)
+# str = "Artificial Intelligence institute"
+# print(str[2:6])
+# print(str[3:len(str)]) #for printing till end from a particular index
+# print(str[4:34])       #for printing till end from a particular index
+# print(str[2:])         #for printing till end from a particular index
+# print(str[:16])#printing till a particular index from starting
+
+#negative slicing
+# str = "apple"
+# print(str[-3:-1]) #pl(e is at -1 so therefor it is not included)
+
+# #string functions
+# str = "artificial Intelligence institute"
+# print(str.endswith("tute")) #true
+# print(str.endswith("tell")) #false
+
+# print(str.capitalize()) #does not change the actual string
+# str = str.capitalize() #actual string is changed
+# print(str) 
+
+# print(str.replace("i","j"))
+# print(str.replace("institute","academy"))
+
+# print(str.find("tell")) #13
+# print(str.find("out"))  #-1
+
+# print(str.count("i"))#7
+# print(str.count("ti"))#2
+
+#Q) WAP to input users first name and print its length
+
+# name = input("enter name:")
+# print("the length of the name is:",len(name))
+
+#Q) WAP to find occurence of $ in a string
+
+# str = "hi, $i am the $ symbol $35.22"
+# print(str.count("$"))
+
+# #conditional statements
+
+# #traffic light
+
+# light = input("enter traffic light color:")
+
+# if(light=="red"):
+#     print("stop")
+# elif(light=="green"):
+#     print("go")
+# elif(light=="yellow"):
+#     print("wait")
+# else:
+#     print("invalid")
+
+# #voting
+
+# age = int(input("enter your age:"))
+
+# if(age>=18):
+#     print("eligible for voting")
+# else:
+#     print("not eligible")
+
+# #grading system
+
+# marks = float(input("enter the marks obtained:"))
+
+# if(marks>=90):
+#     print("Grade A")
+# elif(marks<90 and marks>=80):
+#     print("Grade B")
+# elif(marks<80 and marks>=75):
+#     print("Grade C")
+# else:
+#     print("Grade D")
+
+# #nesting
+
+# age = int(input("enter your age:"))
+
+# if(age>=18):
+#     if(age>=80):
+#         print("cannot drive")
+#     else:
+#         print("can drive")
+# else:
+#     print("cannot drive")
+
+#Q) WAP to check if a number entered by the user is odd or even
+
+# num = int(input("enter a number:"))
+
+# if(num%2==0):
+#     print("the number is even")
+# else:
+#     print("the number is odd")
+
+#Q) WAP to find greatest of 3 numbers entered by the user
+
+# a = int(input("enter first number:"))
+# b = int(input("enter second number:"))
+# c = int(input("enter third number:"))
+
+# if(a>=b and a>=c):
+#     print(a,"is the greatest number")
+# elif(b>=c):
+#     print(b,"is the greatest number")
+# else:
+#     print(c,"is the greatest number")
+
+#Q) WAP to check if a number is multiple of 7 or not
+
+# num = int(input("enter a number:"))
+
+# if(num%7==0):
+#     print("the number is a multiple of 7")
+# else:
+#     print("not a multiple")
